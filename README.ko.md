@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.teloa.ai/en/"><img src="assets/brand/teloa-reading.webp" width="120" height="120" alt="책을 읽는 다람쥐 Teloa"></a>
+  <a href="https://teloa.dev/en/"><img src="assets/brand/teloa-reading.webp" width="120" height="120" alt="책을 읽는 다람쥐 Teloa"></a>
 </p>
 
 # AI Worker Standard 1.0
@@ -10,7 +10,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-[Website](https://www.teloa.ai/en/) · [Docs](https://docs.teloa.ai/en/) · [Marketplace](https://market.teloa.ai/en/) · [AI Security](https://security.teloa.ai/?lang=en) · [Blog](https://www.teloa.ai/en/blog/) · [Security reports](https://security.teloa.ai/report/?lang=en)
+[Website](https://teloa.dev/en/) · [Docs](https://teloa.dev/docs/en/) · [Marketplace](https://teloa.dev/market/en/) · [AI Security](https://teloa.dev/security/?lang=en) · [Blog](https://teloa.dev/en/blog/) · [Security reports](https://teloa.dev/security/report/?lang=en)
 
 [![Version 1.0](assets/badges/version.svg)](https://github.com/teloa-ai/ai-worker-standard/releases/tag/v1.0) [![8 core rules](assets/badges/core-rules.svg)](spec/core.ko.md) [![8 languages](assets/badges/languages.svg)](docs/languages.md) [![License Apache-2.0](assets/badges/license.svg)](LICENSE)
 
